@@ -1,0 +1,5 @@
+(version 1)
+
+(rule "matrix data between 0603 cap pads"
+  (constraint clearance (min 0.15mm))
+  (condition "A.Type == 'Track' && B.Type == 'Pad' && B.memberOfFootprint('C*') && (A.NetName == 'Net-(D*-DOUT)' || A.NetName == 'Net-(D*-DIN)' || A.NetName == '/ROW*')"))
