@@ -5,6 +5,8 @@
    A PCB business card with a neopixel matrix and NFC on it. Made for Hack Club <a href="https://advent.hackclub.com">Advent</a>!
 </p>
 
+
+
 ## Schematic & PCB
 ### Images
 #### PCB
@@ -17,13 +19,12 @@
 - Schematic (PDF): [`PCB/Minty-Schem.pdf`](PCB/Minty-Schem.pdf)
 - Gerbers: [`PCB/production/`](PCB/production/)
 
-## Usage
 
-### NFC
-With NFC Tools or some other software, write this NFC command, `A2:03:E1:10:6D:00,A2:04:03:04:D8:00,A2:05:00:00:FE:00`.\
-This will format the chip and allow it to be written to.
+## Firmware
+Very basic firmware in rust that either shows a diagonal rainbow pattern or falling snow (like the demo gif at the start!)\
+*More is planning on being made later*
 
-### Firmware
+### Usage 
 1. Install the build tools (once):
    ```
    rustup target add thumbv6m-none-eabi
@@ -42,6 +43,10 @@ This will format the chip and allow it to be written to.
    ```
    dfu-util -a 0 -s 0x08000000:leave -D card.bin
    ```
+
+## NFC
+With NFC Tools or some other software, write this NFC command, `A2:03:E1:10:6D:00,A2:04:03:04:D8:00,A2:05:00:00:FE:00`.\
+This will format the chip and allow it to be written to.
 
 ## BOM
 
