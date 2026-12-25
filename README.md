@@ -15,7 +15,7 @@
 
 ### Files
 - Schematic (PDF): [`PCB/Minty-Schem.pdf`](PCB/Minty-Schem.pdf)
-- Gerbers: [`PCB/production/`](production/)
+- Gerbers: [`PCB/production/`](PCB/production/)
 
 ## Usage
 
