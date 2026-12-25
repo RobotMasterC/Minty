@@ -1,0 +1,16 @@
+[package]
+name = "minty"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+embassy-stm32 = { version = "0.6.0", features = ["stm32f072cb", "memory-x", "time-driver-tim2"] }
+embassy-executor = { version = "0.10.0", features = ["platform-cortex-m", "executor-thread"] }
+embassy-time = { version = "0.5.2", features = ["tick-hz-32_768"] }
+cortex-m = { version = "0.7.6", features = ["critical-section-single-core"] }
+cortex-m-rt = "0.7.0"
+panic-halt = "1.0.0"
+
+[profile.release]
+opt-level = "s"
+lto = true
