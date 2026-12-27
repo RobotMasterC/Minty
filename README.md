@@ -29,26 +29,6 @@ Currently there are 4 options
 - Rotating Hack Club logo [Firmware/logo](/Firmware/logo) (Demo gif at the start!)
 *More might be made later*
 
-### Usage 
-1. Install the build tools (once):
-   ```
-   rustup target add thumbv6m-none-eabi
-   rustup component add llvm-tools
-   cargo install cargo-binutils
-   ```
-2. Build the binary:
-   ```
-   cd firmware
-   cargo build --release
-   cargo objcopy --release -- -O binary card.bin
-   ```
-3. Plug in the card over USB-C.
-4. Hold **BOOT0** (SW1), tap **RESET** (SW2), then let go of BOOT0.
-5. Flash it:
-   ```
-   dfu-util -a 0 -s 0x08000000:leave -D card.bin
-   ```
-
 ### Usage
 
 1. Install the build tools (once):
