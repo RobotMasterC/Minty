@@ -26,7 +26,7 @@ Currently there are 4 options *(More might be made later)*
 - Snow or Rainbow [/Firmware/minty](/Firmware/flappy/)
 - Flappy Bird [Firmware/flappy](/Firmware/flappy/)
 - Customizable scrolling text [Firmware/scroll](/Firmware/logo/)
-- Rotating Hack Club logo [Firmware/logo](/Firmware/logo) (Demo gif at the start!)\
+- Rotating Hack Club logo [Firmware/logo](/Firmware/logo) (Demo gif at the start!)
 
 ### Usage
 
