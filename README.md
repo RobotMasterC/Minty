@@ -10,10 +10,10 @@
 ## Schematic & PCB
 ### Images
 #### PCB
-<img width="574" height="310" alt="image" src="https://raw.githubusercontent.com/RobotMasterC/Minty/refs/heads/main/Images/PCB.png" />
+<img width="574" alt="image" src="https://raw.githubusercontent.com/RobotMasterC/Minty/refs/heads/main/Images/PCB.png" />
 
 #### Schematic
-<img width="574" height="392" alt="image" src="https://raw.githubusercontent.com/RobotMasterC/Minty/refs/heads/main/Images/Schematic.png" />
+<img width="574" alt="image" src="https://raw.githubusercontent.com/RobotMasterC/Minty/refs/heads/main/Images/Schematic.png" />
 
 ### Files
 - Schematic (PDF): [`PCB/Minty-Schem.pdf`](PCB/Minty-Schem.pdf)
