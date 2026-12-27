@@ -21,13 +21,12 @@
 
 
 ## Firmware
-Currently there are 4 options
+Currently there are 4 options *(More might be made later)*
 
 - Snow or Rainbow [/Firmware/minty](/Firmware/flappy/)
 - Flappy Bird [Firmware/flappy](/Firmware/flappy/)
 - Customizable scrolling text [Firmware/scroll](/Firmware/logo/)
-- Rotating Hack Club logo [Firmware/logo](/Firmware/logo) (Demo gif at the start!)
-*More might be made later*
+- Rotating Hack Club logo [Firmware/logo](/Firmware/logo) (Demo gif at the start!)\
 
 ### Usage
 
@@ -87,4 +86,4 @@ Full BOM: [`bom.csv`](bom.csv)
 | LiPo Charger                  | 1        | C424093     | $0.4489               | $0.4489         |
 | 3.3V LDO                      | 1        | C82942      | $0.0284               | $0.0284         |
 | NFC Tag IC                    | 1        | C710403     | $0.3056               | $0.3056         |
-| **Parts Subtotal**            | **165**  | —           | **$6.88 Without PCBs**|  **$12.00**     |
+| **Parts Subtotal**            | **164**  | —           | **$6.88 Without PCBs**|  **$12.00**     |
