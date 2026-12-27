@@ -17,6 +17,7 @@ _autosave-*
 *-save.kicad_pcb
 fp-info-cache
 .history
+*.lck
 
 # Netlist files (exported from Eeschema)
 *.net
@@ -48,3 +49,5 @@ target
 
 # rustc will dump stack traces when hitting an internal compiler error to PWD
 rustc-ice-*.txt
+PCB/production/designators.csv
+PCB/production/netlist.ipc

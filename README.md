@@ -1,7 +1,7 @@
 # Minty
 
 <p align=center>
-  <img width="400" alt="image" src="https://raw.githubusercontent.com/RobotMasterC/Minty/refs/heads/main/Images/snow.gif" /><br><br>
+  <img width="400" alt="image" src="https://raw.githubusercontent.com/RobotMasterC/Minty/refs/heads/main/Images/logo.gif" /><br><br>
    A PCB business card with a neopixel matrix and NFC on it. Made for Hack Club <a href="https://advent.hackclub.com">Advent</a>!
 </p>
 
@@ -21,8 +21,13 @@
 
 
 ## Firmware
-Very basic firmware in rust that either shows a diagonal rainbow pattern or falling snow (like the demo gif at the start!)\
-*More is planning on being made later*
+Currently there are 4 options
+
+- Snow or Rainbow [/Firmware/minty](/Firmware/flappy/)
+- Flappy Bird [Firmware/flappy](/Firmware/flappy/)
+- Customizable scrolling text [Firmware/scroll](/Firmware/logo/)
+- Rotating Hack Club logo [Firmware/logo](/Firmware/logo) (Demo gif at the start!)
+*More might be made later*
 
 ### Usage 
 1. Install the build tools (once):
@@ -34,6 +39,27 @@ Very basic firmware in rust that either shows a diagonal rainbow pattern or fall
 2. Build the binary:
    ```
    cd firmware
+   cargo build --release
+   cargo objcopy --release -- -O binary card.bin
+   ```
+3. Plug in the card over USB-C.
+4. Hold **BOOT0** (SW1), tap **RESET** (SW2), then let go of BOOT0.
+5. Flash it:
+   ```
+   dfu-util -a 0 -s 0x08000000:leave -D card.bin
+   ```
+
+### Usage
+
+1. Install the build tools (once):
+   ```
+   rustup target add thumbv6m-none-eabi
+   rustup component add llvm-tools
+   cargo install cargo-binutils
+   ```
+2. Build the program you want (swap `minty` for `flappy`, `scroll` or `logo`):
+   ```
+   cd Firmware/minty
    cargo build --release
    cargo objcopy --release -- -O binary card.bin
    ```
