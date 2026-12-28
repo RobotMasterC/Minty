@@ -1,11 +1,17 @@
 # Minty
 
+<p align="center">
+  <img alt="License" src="https://img.shields.io/github/license/RobotMasterC/Minty">
+  <img alt="MCU: STM32F072" src="https://img.shields.io/badge/MCU-STM32F072-03234B">
+  <img alt="Firmware: Rust" src="https://img.shields.io/badge/firmware-Rust-orange">
+  <img alt="PCB: KiCad" src="https://img.shields.io/badge/PCB-KiCad-314CB0">
+  <img alt="Hackatime: " src="https://hackatime.hackclub.com/api/v1/badge/U08PZHZMXUH/repo/RobotMasterC/Minty">
+</p>
+
 <p align=center>
   <img width="400" alt="image" src="https://raw.githubusercontent.com/RobotMasterC/Minty/refs/heads/main/Images/logo.gif" /><br><br>
    A PCB business card with a neopixel matrix and NFC on it. Made for Hack Club <a href="https://advent.hackclub.com">Advent</a>!
 </p>
-
-
 
 ## Schematic & PCB
 ### Images
@@ -21,7 +27,7 @@
 
 
 ## Firmware
-Currently there are 4 options *(More might be made later)*
+There are four firmware options *(More might be made later)*
 
 - Snow or Rainbow [/Firmware/minty](/Firmware/minty/)
 - Flappy Bird [Firmware/flappy](/Firmware/flappy/)
@@ -57,33 +63,16 @@ This will format the chip and allow it to be written to.
 
 Full BOM: [`bom.csv`](bom.csv)
 
+| Category              | Includes                                                           | Qty     | Cost (USD) |
+| --------------------- | ------------------------------------------------------------------ | ------- | ---------- |
+| Microcontroller & ICs | STM32F072, LiPo charger, NFC tag, 3.3V LDO, USB ESD, level shifter | 6       | $3.01      |
+| LEDs                  | WS2812B RGB, Red, Yellow                                           | 66      | $3.39      |
+| Capacitors            | 100nF, 220nF, 1µF, 4.7µF, 47µF                                     | 77      | $0.23      |
+| Resistors             | 47Ω, 330Ω, 1kΩ, 5.1kΩ, 10kΩ, 100kΩ                                 | 8       | $0.01      |
+| Connector & switches  | USB-C, slide switch, tactile buttons                               | 5       | $0.21      |
+| Diode & MOSFET        | SS14 Schottky, P-MOSFET                                            | 2       | $0.03      |
+| **Parts subtotal**    |                                                                    | **164** | **$6.88**  |
+| PCBs (JLCPCB)         |                                                                    | 5       | $5.12      |
+| **Total**             |                                                                    |         | **$12.00** |
 
-| Designator                    | Quantity | LCSC Part # | Unit Cost (USD)       | Line Cost (USD) |
-| ----------------------------- | -------- | ----------- | --------------------- | --------------- |
-| PCB ( JLCPCB)                 | 5        | —           | —                     | $5.12           |
-| 100nF Capacitor               | 69       | C14663      | $0.0021               | $0.1449         |
-| 4.7uF Capacitor               | 3        | C154959     | $0.0054               | $0.0162         |
-| 1uF Capacitor                 | 3        | C15849      | $0.0047               | $0.0141         |
-| 47uF Capacitor                | 1        | C96123      | $0.0545               | $0.0545         |
-| 220nF Capacitor               | 1        | C21120      | $0.0034               | $0.0034         |
-| WS2812B-2020 RGB LED          | 64       | C52917434   | $0.0529               | $3.3856         |
-| Red LED (charging)            | 1        | C2286       | $0.0036               | $0.0036         |
-| Yellow LED (NFC)              | 1        | C2287       | $0.0052               | $0.0052         |
-| Schottky Diode SS14           | 1        | C2480       | $0.0088               | $0.0088         |
-| USB Type-C Connector          | 1        | C165948     | $0.0975               | $0.0975         |
-| P-MOSFET                      | 1        | C5261054    | $0.0220               | $0.0220         |
-| 10k Ohm Resistor              | 2        | C25804      | $0.0010               | $0.0020         |
-| 330 Ohm Resistor              | 1        | C23138      | $0.0007               | $0.0007         |
-| 5.1k Ohm Resistor             | 2        | C23186      | $0.0007               | $0.0014         |
-| 1k Ohm Resistor               | 1        | C21190      | $0.0007               | $0.0007         |
-| 100k Ohm Resistor             | 1        | C25803      | $0.0011               | $0.0011         |
-| 47 Ohm Resistor               | 1        | C114623     | $0.0011               | $0.0011         |
-| Slide Switch                  | 1        | C431540     | $0.0277               | $0.0277         |
-| Tactile Button                | 3        | C720477     | $0.0278               | $0.0834         |
-| Microcontroller STM32F072CBT6 | 1        | C81720      | $2.1786               | $2.1786         |
-| USB ESD Protection            | 1        | C2827654    | $0.0251               | $0.0251         |
-| Level Shifter Buffer          | 1        | C7394017    | $0.0238               | $0.0238         |
-| LiPo Charger                  | 1        | C424093     | $0.4489               | $0.4489         |
-| 3.3V LDO                      | 1        | C82942      | $0.0284               | $0.0284         |
-| NFC Tag IC                    | 1        | C710403     | $0.3056               | $0.3056         |
-| **Parts Subtotal**            | **164**  | —           | **$6.88 Without PCBs**|  **$12.00**     |
+
